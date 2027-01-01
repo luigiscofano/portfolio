@@ -180,3 +180,8 @@ A [vitrine do projeto](https://luigiscofano.github.io/portfolio/#projeto-mare-mi
 Veja [escopo, fontes e manutenção](docs/MARE-MIUDA.md).
 
 </details>
+
+
+## Direitos autorais e atribuição
+
+© 2026–2027 Luigi Scofano de Araujo, quanto aos materiais originais de sua titularidade. Consulte o [aviso de direitos reservados](LICENSE), que não concede licença de código aberto. Veja o [escopo de direitos, créditos e procedência](COPYRIGHT.md). Direitos e licenças de terceiros, permissões anteriores e exceções legais continuam respeitados. Não há alegação de registro de marca.
